@@ -1,0 +1,6 @@
+docs/.mentor_chat.json
+docs/.mentor_mtimes.json
+.env
+__pycache__/
+*.pyc
+.DS_Store
